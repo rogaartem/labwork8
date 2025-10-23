@@ -1,0 +1,31 @@
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            width: 300px;
+            height: 150px;
+            border: 3px solid #3498db;
+            padding: 10px;
+            margin-bottom: 30px;
+            background-color: #ecf0f1;
+            font-size: 14px;
+        }
+        .content {
+            width: 400px;
+        }
+        .overflow-visible {
+            overflow: visible; 
+        }
+        .overflow-hidden {
+            overflow: hidden;
+            border-color: #e74c3c;
+        }
+        .overflow-scroll {
+            overflow: scroll;
+            border-color: #2ecc71; 
+        }
+        .overflow-auto {
+            overflow: auto;
+            border-color: #f39c12; 
+        }

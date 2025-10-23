@@ -1,0 +1,18 @@
+.block-example {
+            border: 2px solid blue;
+            margin: 10px 0;
+            padding: 5px;
+            background-color: #e6f0ff; 
+        }
+        
+        .inline-example {
+            border: 1px dashed red;
+            padding: 2px;
+            background-color: #fff0f0; 
+        }
+
+        #div-container {
+            border: 3px solid green;
+            padding: 15px;
+            margin-bottom: 20px;
+        }

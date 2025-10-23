@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Практична робота 8</title>
+</head>
+<body>
+<h1>Демонстрація блокових та інлайнових елементів</h1>
+
+    <div id="div-container">
+        <h2>Використання &lt;div&gt; (Блоковий елемент)</h2>
+        <p>Тег &lt;div&gt; використовується як контейнер для інших елементів і за замовчуванням є **блоковим** елементом, тобто займає всю доступну ширину та починається з нового рядка.</p>
+        
+        <div class="block-example">Це перший &lt;div&gt; в контейнері.</div>
+        <div class="block-example">Це другий &lt;div&gt;. Зверніть увагу, що він починається з нового рядка.</div>
+        <p class="block-example">Тег &lt;p&gt; також є блоковим елементом.</p>
+    </div>
+
+    <div>
+        <h2>Використання &lt;span&gt; (Інлайновий елемент)</h2>
+        <p>Тег &lt;span&gt; використовується для групування інлайнових елементів або тексту. За замовчуванням він є **інлайновим** елементом.</p>
+        
+        <p>Ось приклад тексту з виділеними частинами: 
+            <span class="inline-example">Це &lt;span&gt; 1</span>, 
+            <span class="inline-example">це &lt;span&gt; 2</span>, 
+            а <span class="inline-example highlight">цей &lt;span&gt;</span>
+            <span class="inline-example">продовжує бути в тому ж рядку.</span>
+        </p>
+</body>
+</html>

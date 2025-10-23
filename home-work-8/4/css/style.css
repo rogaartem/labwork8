@@ -1,0 +1,53 @@
+ body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            border: 2px solid #34495e;
+            padding: 10px;
+            margin-bottom: 20px;
+            overflow: auto;
+        }
+        .float-box {
+            width: 150px;
+            height: 100px;
+            padding: 10px;
+            margin: 10px;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            line-height: 80px;
+        }
+        .float-left {
+            float: left; 
+            background-color: #e74c3c; 
+        }
+        .float-right {
+            float: right; 
+            background-color: #2ecc71; 
+        }  
+        .clear-box {
+            border: 2px solid #f39c12; 
+            padding: 10px;
+            background-color: #f7dc6f;
+            margin-top: 15px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .clear-both {
+            clear: both; 
+        }
+        .clear-left {
+            clear: left;
+            margin-top: 20px;
+            background-color: #3498db;
+            color: white;
+        }
+        .clear-right {
+            clear: right; 
+            background-color: #9b59b6;
+            color: white;
+        }
+        .content {
+            text-align: justify;
+        }

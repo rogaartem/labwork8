@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float та Clear Демонстрація</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <h1>1. Демонстрація float (Обтікання)</h1>
+
+    <div class="container">
+        <h2>Обтікання тексту</h2>
+        
+        <div class="float-box float-left">FLOAT: LEFT</div>
+        
+        <p class="content">
+            Цей текстовий абзац демонструє, як працює властивість `float`. Коли елемент, наприклад, червоний блок зліва, має `float: left`, наступний контент (цей текст) **обтікає** його з протилежного боку (справа). Якщо розмір вікна дозволяє, текст продовжує заповнювати простір поруч із плаваючим елементом, доки не досягне його нижньої межі. Таким чином створюються ефекти розміщення, схожі на розміщення зображень у газеті або журналі.
+        </p>
+        
+        <div class="float-box float-right">FLOAT: RIGHT</div>
+        
+        <p class="content">
+            Тепер зелений блок праворуч має `float: right`. Зверніть увагу, що цей текст обтікає його з лівого боку. Плаваючі елементи виймаються з нормального потоку документа, що дозволяє іншим елементам (таким як цей абзац) заповнювати простір, що звільнився.
+        </p>
+
+    </div>
+
+    <h1>2. Демонстрація clear (Контроль обтікання)</h1>
+
+    <div class="container">
+        <h2>Застосування clear</h2>
+        
+        <div class="float-box float-left">FLOAT: LEFT (А)</div>
+        <div class="float-box float-right">FLOAT: RIGHT (Б)</div>
+        
+        <div class="clear-box clear-both">
+            <p>Цей блок використовує **`clear: both`**.</p>
+            <p>Він не може розміщуватися поруч із плаваючими елементами (А та Б) і починається після того, як обидва плаваючі елементи завершаться.</p>
+        </div>
+        
+        <div class="float-box float-left">FLOAT: LEFT (В)</div>
+        
+        <div class="clear-box clear-right">
+            <p>Цей блок використовує **`clear: right`**.</p>
+            <p>Він розташовується поруч з плаваючим елементом (В) зліва, але опускається нижче будь-яких плаваючих елементів справа (якщо вони були).</p>
+        </div>
+        
+        <div class="float-box float-right">FLOAT: RIGHT (Г)</div>
+        
+        <div class="clear-box clear-left">
+            <p>Цей блок використовує **`clear: left`**.</p>
+            <p>Він розташовується поруч з плаваючим елементом (Г) справа, але опускається нижче будь-яких плаваючих елементів зліва (якщо вони були).</p>
+        </div>
+
+    </div>
+    
+</body>
+</html>

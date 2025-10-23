@@ -1,0 +1,6 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+h1, h2 { border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+ul, ol { margin-left: 20px; }

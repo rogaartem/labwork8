@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Демонстрація Position у CSS</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="fixed-header">
+        Це елемент з **position: fixed**. Він завжди залишається видимим у верхній частині екрана.
+    </header>
+    <div class="fixed-spacer"></div> <h1>Демонстрація position</h1>
+    <p>Прокрутіть сторінку вниз, щоб побачити ефекти fixed та sticky!</p>
+    
+    <hr>
+    
+    <h2>1. position: static (За замовчуванням)</h2>
+    <div class="box static-box">Static 1</div>
+    <div class="box static-box">Static 2</div>
+    <p>Елементи позиціонуються відповідно до нормального потоку документа. Властивості `top`, `bottom`, `left`, `right` **не працюють**.</p>
+    
+    <hr>
+    
+    <h2>2. position: relative</h2>
+    <div class="box relative-box">Relative (Зміщено)</div>
+    <p>Елемент зміщується **відносно своєї нормальної позиції**. Простір, який він займав, залишається порожнім. Наступні елементи не займають його місце.</p>
+    
+    <hr>
+
+    <h2>3. position: absolute</h2>
+    <div class="relative-container">
+        <h3>Батьківський контейнер (position: relative)</h3>
+        <div class="box absolute-box">Absolute</div>
+        <p>Цей елемент `absolute-box` позиціонується **відносно найближчого батьківського елемента з позиціонуванням** (`relative` у цьому випадку). Якщо такого батька немає, він позиціонується відносно `<body>`.</p>
+        <p>Важливо: `absolute-box` вийнятий із нормального потоку документа, тому текст під ним займає його місце.</p>
+    </div>
+    
+    <hr>
+
+    <h2>4. Порівняння fixed та sticky</h2>
+    
+    <p style="margin-top: 400px;">Прокручуйте вниз, щоб побачити, як фіксований елемент (зверху) та "липкий" елемент поводяться по-різному.</p>
+    
+    <div class="sticky-section">
+        <h3>Секція для демонстрації Sticky</h3>
+        
+        <div class="sticky-box">
+            Це елемент з **position: sticky** (top: 60px).
+        </div>
+        
+        <p>Текст під sticky-блоком.</p>
+        <p>Sticky-елемент поводиться як **relative**, доки не досягне певної точки (60px від верху). Після цього він поводиться як **fixed** і залишається на місці, доки його батьківський контейнер (ця сіра секція) не прокрутиться за межі екрана.</p>
+        <p>Текст для прокрутки...</p>
+        <p>Текст для прокрутки...</p>
+        <p>Текст для прокрутки...</p>
+        <p>Текст для прокрутки...</p>
+        <p>Текст для прокрутки...</p>
+        
+        <div style="height: 500px; background-color: #bdc3c7; padding: 20px;">
+            Кінець батьківського контейнера **sticky**. Коли ви прокрутите цей блок за межі екрана, sticky-елемент почне рухатися разом з ним.
+        </div>
+    </div>
+    
+    <div style="height: 200px; padding: 20px; background-color: #34495e; color: white;">
+        Контент після sticky-секції.
+    </div>
+
+</body>
+</html>
